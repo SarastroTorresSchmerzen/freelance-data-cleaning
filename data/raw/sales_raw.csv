@@ -1,0 +1,13 @@
+order_id,customer,product,quantity,unit_price,order_date,city
+1001,Ana Perez,Keyboard,2,25.50,2026-09-01,Santiago
+1002,juan lopez,Mouse,1,15,01/09/2026,santiago
+1003, MARIA GOMEZ ,Monitor,1,180.00,2026-09-02,Valparaiso
+1004,Ana Perez,Keyboard,2,25.50,2026-09-01,Santiago
+1005,Carlos Diaz,Mouse,3,15.00,2026-09-03,Concepcion
+1006,,Keyboard,1,25.50,2026-09-03,Santiago
+1007,Pedro Ruiz,Monitor,2,180,04-09-2026,Valparaiso
+1008,LUIS TORRES,Mouse,0,15.00,2026-09-05,Santiago
+1009,Laura Silva,Keyboard,2,25.50,2026-09-05,Santiago
+1010,juan lopez,Mouse,1,15.00,01/09/2026,santiago
+1011,Diego Rojas,Monitor,1,invalid,2026-09-06,Concepcion
+1012,Paula Soto,,2,25.50,2026-09-07,Valparaiso

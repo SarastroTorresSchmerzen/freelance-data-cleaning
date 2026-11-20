@@ -1,0 +1,13 @@
+order_id,customer,product,quantity,unit_price,order_date,city,missing_customer,missing_product,missing_price,invalid_quantity,possible_duplicate,review_required
+1001,Ana Perez,Keyboard,2,25.5,2026-09-01,Santiago,False,False,False,False,True,True
+1002,Juan Lopez,Mouse,1,15.0,2026-09-01,Santiago,False,False,False,False,True,True
+1003,Maria Gomez,Monitor,1,180.0,2026-09-02,Valparaiso,False,False,False,False,False,False
+1004,Ana Perez,Keyboard,2,25.5,2026-09-01,Santiago,False,False,False,False,True,True
+1005,Carlos Diaz,Mouse,3,15.0,2026-09-03,Concepcion,False,False,False,False,False,False
+1006,,Keyboard,1,25.5,2026-09-03,Santiago,True,False,False,False,False,True
+1007,Pedro Ruiz,Monitor,2,180.0,2026-09-04,Valparaiso,False,False,False,False,False,False
+1008,Luis Torres,Mouse,0,15.0,2026-09-05,Santiago,False,False,False,True,False,True
+1009,Laura Silva,Keyboard,2,25.5,2026-09-05,Santiago,False,False,False,False,False,False
+1010,Juan Lopez,Mouse,1,15.0,2026-09-01,Santiago,False,False,False,False,True,True
+1011,Diego Rojas,Monitor,1,,2026-09-06,Concepcion,False,False,True,False,False,True
+1012,Paula Soto,,2,25.5,2026-09-07,Valparaiso,False,True,False,False,False,True
